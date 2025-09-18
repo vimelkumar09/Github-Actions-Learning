@@ -1,0 +1,20 @@
+name: Specifies the name of the workflow or job.
+on: Defines the events that trigger the workflow (e.g., push, pull_request, schedule).
+jobs: Groups the jobs in the workflow.
+runs-on: Specifies the runner environment (e.g., ubuntu-latest, windows-latest).
+steps: Defines the individual steps within a job.
+uses: Specifies an action or reusable workflow to use in a step.
+run: Executes shell commands or scripts in a step.
+env: Sets environment variables for a job or step.
+with: Provides input parameters for an action.
+if: Adds conditional logic to jobs or steps.
+needs: Specifies dependencies between jobs.
+outputs: Defines outputs for a job.
+secrets: References stored secrets for secure data handling.
+timeout-minutes: Sets a timeout for a job.
+continue-on-error: Allows a job or step to continue even if it fails.
+strategy: Defines matrix builds for testing multiple configurations.
+permissions: Configures permissions for the GITHUB_TOKEN.
+container: Specifies a Docker container for the job.
+services: Defines additional service containers (e.g., databases).
+defaults: Sets default values for run steps.
